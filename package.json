@@ -20,6 +20,14 @@
   "author": "",
   "license": "MIT",
   "description": "roblox-ts typings for MAD STUDIO Replica — state replication with life cycle handling and per-client subscription control.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KyleHercegg/replica.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KyleHercegg/replica/issues"
+  },
+  "homepage": "https://github.com/KyleHercegg/replica#readme",
   "files": [
     "out",
     "!**/*.tsbuildinfo"
