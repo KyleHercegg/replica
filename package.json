@@ -1,0 +1,43 @@
+{
+  "name": "@rbxts/replica",
+  "version": "1.0.0",
+  "main": "out/init.luau",
+  "types": "out/index.d.ts",
+  "scripts": {
+    "build": "rbxtsc",
+    "watch": "rbxtsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "roblox",
+    "roblox-ts",
+    "rbxts",
+    "replica",
+    "replication",
+    "networking",
+    "state"
+  ],
+  "author": "",
+  "license": "MIT",
+  "description": "roblox-ts typings for MAD STUDIO Replica — state replication with life cycle handling and per-client subscription control.",
+  "files": [
+    "out",
+    "!**/*.tsbuildinfo"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "^3.0.0-types.0",
+    "@rbxts/types": "^1.0.916",
+    "@typescript-eslint/eslint-plugin": "^8.59.0",
+    "@typescript-eslint/parser": "^8.59.0",
+    "eslint": "^10.2.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-roblox-ts": "^1.4.0",
+    "prettier": "^3.8.3",
+    "roblox-ts": "^3.0.0",
+    "typescript": "^5.9.3"
+  }
+}
